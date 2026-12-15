@@ -1,6 +1,6 @@
 # Gassler Design
 
-[Version: 0.1.44](https://github.com/StoicDreams/GasslerDesign)
+[Version: 0.1.45](https://github.com/StoicDreams/GasslerDesign)
 
 [WebUI](https://github.com/StoicDreams/WebUI)
 
